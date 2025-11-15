@@ -1,0 +1,26 @@
+{
+    "format_version": 2,
+    "header": {
+      "name": "挨拶コマンド！",
+      "description": "挨拶コマンドを追加します",
+      "uuid": "c47eef7a-dc94-45a6-96d8-9117d2c984b8",
+      "version": [1, 0, 0],
+      "min_engine_version": [1, 21, 120]
+    },
+    "modules": [
+      {
+        "type": "script",
+        "language": "javascript",
+        "uuid": "d77b9c7b-e8f5-49d0-b11f-a18ca1ce7e4a",
+        "entry": "scripts/main.js",
+        "version": [1, 0, 0]
+      }
+    ],
+    "capabilities": ["script_eval"],
+    "dependencies": [
+      {
+        "module_name": "@minecraft/server",
+        "version": "beta"
+      }
+    ]
+  }
